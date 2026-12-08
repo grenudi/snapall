@@ -35,6 +35,7 @@ Decided, not built: recording each change's weight (how it was asked: changed, o
 |---|---|---|
 | C | `Type::List` needs a closed `allowed` set, so a runtime-determined list cannot be declared (argenv#25). Worked around: `--only` is a string, pinned by a test | open upstream |
 | F | Migrate argenv to schemars 1.x (argenv#28); no effect on snapall | open upstream |
+| G | `snapall.argenv.json` names the schema it keeps to: a first key `"$schema"` at argenv's schema, raw GitHub at the argenv release snapall is built with (the software-engineering canon's practice `schema-from-the-types`; asked by grenudi/ideal-agent, item data-schemas-owners, on the author's go of 2026-12-08). Best written by argenv when it generates the file, so every program's contract carries it; until then, the file regenerated with the line. ideal-agent's land guard refuses a new data file naming no schema; this changed one is said, not refused | open |
 
 ## Dependencies
 | # | Item | Status |
