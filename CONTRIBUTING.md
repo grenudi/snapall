@@ -53,4 +53,4 @@ Pull requests are squash-merged and the **PR title** must be a Conventional Comm
 
 ## Licensing of contributions
 
-snapall is 0BSD: [LICENSE](LICENSE). The licences of the dependencies are checked by `cargo deny check licenses`.
+snapall is 0BSD: [LICENSE](LICENSE).
