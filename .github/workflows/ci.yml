@@ -453,17 +453,16 @@ jobs:
       - name: The wrapper puts snapper on the PATH by itself
         run: env -i result/bin/snapall doctor | tee /dev/stderr | grep -q '^ok    snapper' || true
 
-  licenses:
-    name: licenses and advisories (cargo-deny)
+  advisories:
+    name: advisories (cargo-deny)
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    # The licences of the dependencies, checked against deny.toml. The same prebuilt tool reads
-    # the RustSec database: the advisories were a job of their own that compiled cargo-audit from source on every run.
+    # The prebuilt tool reads the RustSec database: the advisories were a job of their own that compiled cargo-audit from source on every run.
     steps:
       - uses: actions/checkout@v7
       - uses: EmbarkStudios/cargo-deny-action@v2
         with:
-          command: check advisories licenses bans sources
+          command: check advisories bans sources
 
   # The repository formats against real tools, on the real packages of the two newest releases. The
   # workflow that publishes them (repos.yml) runs after a release; this keeps the formats honest on

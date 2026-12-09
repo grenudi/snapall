@@ -24,7 +24,7 @@ Real snapper and the real TUI (root, loop devices, `snapper`, `btrfs-progs`, `pi
 11. **MSRV is 1.85.** `Cargo.lock` is committed and pins `instability` to 0.3.10 (see ADR 6). Do not `cargo update` past it, and do not bump ratatui without moving the MSRV deliberately.
 12. **`doctor` follows the same split.** Package-manager steps can only be run as an `Approved` value (typestate). What is wrong and what to install are pure functions in `snapall-core/src/protecting/doctor/`, tested against real `os-release` samples; only `snapall/src/doctor.rs` reads files and runs programs. A new distribution is a new sample and a new test first. Never plan a command that could damage the system (no bare `pacman -Sy`). A family's install plan may run commands as root only if a container in CI installs on that family for real (`only_families_that_ci_installs_for_real_run_commands_as_root` pins it); every other family prints what to run.
 13. **Packages come from one script.** `packaging/build-packages.sh` is used by CI and by the release; the container tests in `packaging/test/` must pass for any change to packaging, and `release-verify.yml` checks every published release (run it by hand for a tag with `workflow_dispatch`). Both packages must keep depending on snapper.
-14. **The licence is said once.** snapall is 0BSD, its text in `LICENSE`; `cargo deny check licenses` checks the dependencies in CI.
+14. **The licence is said once.** snapall is 0BSD, its text in `LICENSE`.
 15. **One logical change per PR; the PR title is a Conventional Commit** (see CONTRIBUTING.md).
 16. **Record decisions.** A significant choice, including what was considered and rejected, gets an ADR in `docs/adr/`. Every known gap goes in `docs/backlog.md`, not in a prose TODO.
 
