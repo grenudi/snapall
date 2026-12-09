@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What taking a snapshot reports: what was taken, or what would be.
 
 use serde_json::{json, Value};

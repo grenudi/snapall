@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the Snapshots tab does when the areas and their snapshots arrive, and after a snapshot is taken.
 
 use crate::model::*;

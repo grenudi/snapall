@@ -139,7 +139,7 @@ jobs:
             man/snapall.1.gz desktop/snapall.desktop desktop/snapall.svg filemanagers/snapall-file-menu filemanagers/snapall.kio-servicemenu.desktop filemanagers/snapall.nemo_action filemanagers/snapall.libfm-action.desktop filemanagers/snapall-nautilus.py install.sh; do
             test -f "$root/$file" || { echo "the tarball lacks $file" >&2; exit 1; }
           done
-          head -n 3 "$root/LICENSE" | grep -q 'GNU GENERAL PUBLIC LICENSE'
+          head -n 3 "$root/LICENSE" | grep -q 'Permission to use, copy, modify'
           # What is shipped is what the binary generates.
           "$root/snapall" completions bash | cmp - "$root/completions/snapall.bash"
           # The doctor test below runs the very binary users download.

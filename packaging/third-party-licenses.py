@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """Write THIRD-PARTY-LICENSES.md: the notices of every library inside the snapall binary.
 
 The binary is distributed with its dependencies compiled in, and MIT, BSD and Apache-2.0
@@ -92,8 +88,8 @@ def main():
     lines = [
         "# Third-party licenses",
         "",
-        "snapall is licensed under the GNU General Public License, version 3 or (at your option) any later",
-        "version (see `LICENSE`). The snapall binary contains the libraries below, each under its own",
+        "snapall is 0BSD",
+        "(see `LICENSE`). The snapall binary contains the libraries below, each under its own",
         "license, reproduced here as those licenses require.",
         "",
         f"Generated from `Cargo.lock` for `{TARGET}`: {len(packages)} libraries.",

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a restore of every area says about itself: how many areas were put back and where the way back is, why it failed,
 //! or how far it got before it was stopped.
 

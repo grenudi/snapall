@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The journal on disk: one JSON object per line, appended. A line is written in a single call, which
 //! the kernel does not interleave with another program's, so the window and a command writing at the same
 //! moment cannot spoil each other's lines. The file is rotated when it grows, and a line that cannot be read

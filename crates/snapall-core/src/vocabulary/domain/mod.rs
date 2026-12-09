@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The nouns snapall works with, each checked when it is made: area names, snapshot numbers, descriptions and points. Untrusted text is parsed into these once, at the boundary;
 //! everything downstream receives a value that cannot be invalid.
 

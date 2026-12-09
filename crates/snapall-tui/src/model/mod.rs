@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the window does when something happens: its state, what can happen to it, and what it asks for in return.
 //!
 //! Nothing here touches a terminal or a backend. `update` mutates the state and returns

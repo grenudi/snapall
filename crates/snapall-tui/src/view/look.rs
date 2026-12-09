@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How things that can be clicked look: at rest, under the mouse, and just clicked. One place, so that the
 //! button bar, the tabs and the prompts' buttons are recognisably the same kind of thing.
 //!

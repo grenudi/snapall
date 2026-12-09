@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The in-memory stand-in and the contract, tested against themselves.
 
 #![cfg(test)]

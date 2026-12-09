@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! Protecting a part of the disk from inside the window: what it shows, what it asks, what it does,
 //! and what it says when it cannot. Drawn at a standard 80x24.

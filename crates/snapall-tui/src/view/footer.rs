@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The two lines under the status bar: the explanation of whatever the mouse is over, and the keys as buttons.
 
 use crate::model::Key;

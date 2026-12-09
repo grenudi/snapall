@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What putting files back does to paths, in words: only what happens, never a row of zeros.
 
 /// `1 removed`, `2 reverted, 1 brought back`, or `no change`: the parts that are not none, in the order a person reads them.

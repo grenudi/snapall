@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! The cold read, as a test: does the generated outline alone lead a stranger to the right module?
 //!

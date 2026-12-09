@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The questions the window asks. Each is a folder of its own: what opens it, what its keys do and what comes of the
 //! answer (`asking`), and how it is drawn (`drawing`), so a question is read in one place.
 

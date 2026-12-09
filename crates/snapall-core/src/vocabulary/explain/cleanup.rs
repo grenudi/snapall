@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a person is told about cleanup and about how room is counted.
 
 use crate::ports::machine::QuotaMode;

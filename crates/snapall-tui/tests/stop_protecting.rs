@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! Stopping the protection of an area: the one thing snapall does that cannot be taken back, so it says
 //! what it will do, wants the name typed out, and refuses the system area.

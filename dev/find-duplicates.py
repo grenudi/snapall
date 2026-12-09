@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """Find the same code written in more than one place.
 
     dev/find-duplicates.py [--lines N] [--min-chars C] [--top T] [--near]

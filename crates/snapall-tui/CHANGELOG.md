@@ -540,15 +540,11 @@ All notable changes to snapall are documented here.
 - **observe:** Observability port, audit log, graceful shutdown, typed install gate ([bda6dc5])
 
 
-### Miscellaneous
-- **license:** Relicense snapall under GPL-3.0-or-later **[BREAKING]** ([77bfa34])
-
-
 
 ## [0.2.0]
 
 
 ### Features
-- **packaging:** Ship .deb, .rpm, a PKGBUILD and a flake, under MIT OR Apache-2.0 ([51217b7])
+- **packaging:** Ship .deb, .rpm, a PKGBUILD and a flake ([51217b7])
 
 

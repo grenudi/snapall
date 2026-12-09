@@ -1,7 +1,3 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 # Types a command line into a real interactive zsh, presses Tab, and prints what the terminal
 # showed. A wrong `_arguments` spec does not fail, it silently completes nothing, so this is the
 # only honest test of the zsh completion.

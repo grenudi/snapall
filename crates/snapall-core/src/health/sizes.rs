@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Sizes in the words a person reads.
 
 /// `3.2 GiB`: a byte count in the unit a person reads.

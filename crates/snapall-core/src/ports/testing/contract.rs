@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The contract every backend must satisfy, as one function to run against it.
 
 use crate::ports::snapshots::SnapshotBackend;

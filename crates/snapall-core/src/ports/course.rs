@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! A change that takes several steps (a snapshot of every area, a restore point put back area by area)
 //! follows a [`Course`]: before each step it asks whether to begin it. That is both how progress is
 //! reported and how a change is stopped safely: the answer "no" stops it *between* steps, never inside

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! Groups of areas in the window: see them, make one, change one, take one away, and snapshot one.
 

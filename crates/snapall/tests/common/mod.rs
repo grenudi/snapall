@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Shared by the architecture and findability tests: the debts, written down as data, and the ratchet that may only lower them.
 
 use std::collections::BTreeMap;

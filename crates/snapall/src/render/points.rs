@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Restore points: listing them, what putting one back would do, and what it did.
 
 use serde_json::{json, Value};

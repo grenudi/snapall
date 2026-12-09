@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Where the audit trail goes: nowhere, to stderr, or to a private file.
 
 use std::error::Error;

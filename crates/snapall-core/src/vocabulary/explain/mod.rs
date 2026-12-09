@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What snapall tells a person about what it does, in words that assume nothing: no snapshots, no
 //! filesystems, no snapper. Every screen and command that explains something takes its text from
 //! here, so they say the same thing, and one test keeps the jargon out of all of it.

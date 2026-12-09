@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The history of one file: which area holds it, and what it was in each snapshot.
 
 use crate::going_back::restoring::{clean, under};

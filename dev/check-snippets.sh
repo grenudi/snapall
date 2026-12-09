@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Every system the install-snippets workflow tests has a snippet in the README, and each parses.
 # (Running them needs a release and a real system: .github/workflows/install-snippets.yml.)

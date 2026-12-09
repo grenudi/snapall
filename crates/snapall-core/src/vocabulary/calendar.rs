@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Dates, without a clock: turning seconds into a name for a restore point, and snapper's own date
 //! text into seconds so two snapshots can be compared. The core has no clock; the shell reads one and
 //! hands the number in.

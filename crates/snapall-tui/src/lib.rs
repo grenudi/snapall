@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The window: everything snapall does, in a terminal, with the keys and the mouse, over the same core as the
 //! command line.
 //!

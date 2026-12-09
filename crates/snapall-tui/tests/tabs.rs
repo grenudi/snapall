@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! The tabs, the status bar under every view, the Health tab's explanations and its one action, and the
 //! Activity tab's record. Drawn at 80x24.

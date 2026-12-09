@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the command line says about groups of areas: the list, and what making or changing one did.
 
 use serde_json::{json, Value};

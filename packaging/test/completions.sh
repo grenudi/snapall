@@ -1,9 +1,5 @@
 #!/usr/bin/env bash
 
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 # The completions and the man page, tested in real shells against snapall's real contract.
 #
 #   packaging/test/completions.sh target/release/snapall

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What moment it is, as the number that names a restore point.
 
 use snapall_core::{fresh_point, Point, SnapshotBackend};

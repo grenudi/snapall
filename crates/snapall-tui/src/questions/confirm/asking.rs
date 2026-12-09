@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The question before a change: what it will do, and the answer that goes with its weight. Every change
 //! goes through here, so no prompt can forget to ask, and the answer is the one the table in the core assigns:
 //! `y` or `yes` for a change, `destroy` (and the name, where there is one) for what is lost for good. A bare

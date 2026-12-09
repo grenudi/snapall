@@ -1,9 +1,5 @@
 #!/usr/bin/env bash
 
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 # Build the static release binary so that the same source gives the same bytes wherever it is built.
 #
 #   packaging/build-binary.sh x86_64-unknown-linux-musl

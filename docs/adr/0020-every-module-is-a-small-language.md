@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # ADR 20: Every module is a small language, and the outline is generated
 
 Status: accepted. The rules and their ratchets are built; the code is being brought to them, in the order below.

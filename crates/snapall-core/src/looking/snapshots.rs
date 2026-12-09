@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The snapshots of an area: listing them, and deleting one.
 
 use crate::ports::snapshots::{BackendError, SnapshotBackend};

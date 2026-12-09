@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the window knows: the lists, the cursor, the open prompt, the message, and what it was told about the machine.
 
 mod looked_up;

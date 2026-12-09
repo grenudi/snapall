@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # The idea
 
 snapall is a small program that lets you try risky things on your computer and go back if they go wrong. This page is about how the *code* is meant to feel to read, because that is the thing everything else in this repository has been shaped around.

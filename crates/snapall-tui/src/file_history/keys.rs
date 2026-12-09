@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the keys do on the file history screen: move along the versions, reload them, and put one back.
 
 use crate::model::*;

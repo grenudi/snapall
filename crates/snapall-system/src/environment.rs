@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What this machine is, for the doctor and for setup: its operating system, whether this is the administrator,
 //! and its mount table.
 

@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Run a command with the repository signing key available, and nothing else changed. The key is
 # imported into a throwaway keyring, its fingerprint must be the expected one (so a wrong or replaced

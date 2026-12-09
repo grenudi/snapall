@@ -1,7 +1,3 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 # Nemo (Cinnamon). Installed in /usr/share/nemo/actions/. One selected file, not a folder.
 [Nemo Action]
 Name=Restore from snapshots

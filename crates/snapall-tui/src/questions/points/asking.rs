@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Restore points: the list of them, the preview of the chosen one, and putting one back.
 
 use super::super::putting_back::{areas_in_words, EACH_AREA_IS_SAVED_FIRST};

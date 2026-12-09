@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The window at one moment: its lists, cursor, open question, message, and what it is waiting for.
 
 use super::*;

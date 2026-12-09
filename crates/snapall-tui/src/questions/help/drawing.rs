@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the help: what snapshots are, then the keys.
 
 use crate::theme::ACCENT;

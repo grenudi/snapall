@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Looking at a file as snapper's snapshots keep it, and comparing it with now.
 
 use snapall_core::{BackendError, FileState};

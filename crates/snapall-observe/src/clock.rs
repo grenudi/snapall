@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The time of a line of the log: the clock is read here, and the calendar that turns it into text is the core's.
 
 use std::time::{SystemTime, UNIX_EPOCH};

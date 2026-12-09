@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The tab bar: the brand badge, the three tabs, and where a click on each lands.
 
 use crate::view::*;

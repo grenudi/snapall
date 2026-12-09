@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What is kept: how many snapshots, whether their room is counted, and which areas go together.
 
 use super::*;

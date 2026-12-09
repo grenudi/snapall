@@ -53,10 +53,4 @@ Pull requests are squash-merged and the **PR title** must be a Conventional Comm
 
 ## Licensing of contributions
 
-snapall is GPL-3.0-or-later. By submitting a contribution you license it under the same terms (inbound = outbound); there is no CLA. Every source file carries an SPDX header, and CI runs `reuse lint`: add one to any new file with
-
-```
-reuse annotate --copyright "Your Name" --license GPL-3.0-or-later --skip-unrecognised path/to/file
-```
-
-Other files (documentation, manifests, workflows) are covered by `REUSE.toml`. Dependencies must be GPL-3.0-compatible; `cargo deny check licenses` enforces it.
+snapall is 0BSD: [LICENSE](LICENSE). The licences of the dependencies are checked by `cargo deny check licenses`.

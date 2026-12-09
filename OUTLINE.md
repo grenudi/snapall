@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # Outline
 
 What each part of snapall says it is for, read from the first line of each module. Generated: do not edit. After changing what a module is for, run

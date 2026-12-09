@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! A change handed to the background: the command that carries it out, and the name it is given.
 
 use crate::model::Effect;

@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """How close the code is to "every layer is the top of the layers beneath it", measured the same way at any point in history.
 
     dev/structure-metrics.py                 the numbers for the working tree

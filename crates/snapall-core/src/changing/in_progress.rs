@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! A change in progress: it holds the right to make a change (one at a time across every snapall, and a second is
 //! told who has it and what for), and the journal knows of it from its start to its end, so that the window can show
 //! what was done. Reading never needs it.

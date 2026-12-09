@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a person is told about an area: what could be protected, what protecting does, and why it failed.
 
 use crate::protecting::coverage::{describe, Area, Info, Worth};

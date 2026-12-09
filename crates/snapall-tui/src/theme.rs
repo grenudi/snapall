@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The colours, in one place, so every screen speaks in the same ones: good is green, something to
 //! know is cyan, something to do is yellow, something to do now is red.
 

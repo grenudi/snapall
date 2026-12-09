@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Protecting a part of the disk: making it an area.
 
 use crate::going_back::restoring::clean;

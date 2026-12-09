@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! A change being made from the command line: it is started and written down, followed while it runs (can it be asked to
 //! stop?), and ended with how it went.
 

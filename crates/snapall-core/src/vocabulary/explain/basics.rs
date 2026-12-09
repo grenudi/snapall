@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The explanations and cautions that stand on their own: what a snapshot is, what an area is, which kind of disk snapall works with, and what cannot be undone.
 
 /// What snapall can protect: said wherever a person is told that something is out of its reach, so the format is named and

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the Snapshots tab holds: the protected areas and the snapshots of the chosen one, the cursors, what is
 //! marked, and which pane has the focus.
 

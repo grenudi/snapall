@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Asking the machine what the core wants to know: `df` for a disk, `systemctl` for a background
 //! job, `date` for the time, unit files for a job's schedule, `btrfs` for how room is counted, and a lock
 //! file for who is making a change. What each program prints is parsed by a small pure function, so it is

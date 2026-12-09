@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the Snapshots tab: the protected areas and their groups on the left, the chosen area's snapshots on the right.
 
 use crate::model::{Button, Click, Load, Pane, State};

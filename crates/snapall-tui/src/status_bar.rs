@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The status bar: one line under every view with the numbers that matter (how many snapshots, how
 //! much room they take, how full the disk is, whether cleanup runs, how many things need a look). Each
 //! item is a button: a click goes to the Health tab, at the row that explains it.

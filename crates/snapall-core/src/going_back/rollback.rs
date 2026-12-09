@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The way back from each kind of change, in one place: what it names as the earlier state, the commands that
 //! return to it, and what doing that weighs. The command line and the window both record these, so a change
 //! made in either has the same way back, worded the same, and the wording cannot drift between them.

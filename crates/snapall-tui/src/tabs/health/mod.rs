@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The Health tab: is protection working, how much room does it take, will old snapshots be cleaned
 //! up, and what to do about anything that is not.
 //!

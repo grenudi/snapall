@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a key does on the screen the person is looking at: the tab's own keys first, then the keys every screen shares.
 
 use super::*;

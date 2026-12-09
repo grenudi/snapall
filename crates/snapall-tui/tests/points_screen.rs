@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! The restore points screen: list them, see what each would change, put every area back to one. Drawn
 //! at 80x24, where nine footer buttons and a tall prompt both have to fit.

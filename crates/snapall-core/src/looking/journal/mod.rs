@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What snapall did, remembered: every change writes an event when it starts and another when it ends,
 //! whichever snapall made it (the window or a command), and folding them gives the record a person reads.
 //!

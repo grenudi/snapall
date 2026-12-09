@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Looking, which changes nothing: the areas, their snapshots, the history of a file, the health, the record, the restore points.
 
 use super::*;

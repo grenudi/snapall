@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Talking to snapper: our snapshot verbs, said to it one command at a time.
 
 use crate::files::*;

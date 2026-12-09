@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What pressing a key does on the Health tab: moving along the rows and acting on the chosen one.
 
 use super::*;

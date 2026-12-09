@@ -1,9 +1,5 @@
 #!/usr/bin/env bash
 
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 # Build everything a release ships for one target from an already-built static binary: the
 # .deb, the .rpm, the tarball and the checksums.
 #

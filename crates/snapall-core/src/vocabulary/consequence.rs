@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How heavy an action is (what it weighs), and so what has to be typed before it happens.
 //!
 //! Three weights, because a confirmation only protects when it is rare enough to be read:

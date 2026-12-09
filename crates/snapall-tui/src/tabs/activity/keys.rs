@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the keys do on the Activity tab: move along the changes, and ask to stop the chosen one.
 
 use crate::model::{Effect, Key, State};

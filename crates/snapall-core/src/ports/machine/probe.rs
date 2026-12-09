@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What snapall asks of the machine, as one trait, and the stand-in that answers nothing.
 
 use super::*;

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Which version of snapper is installed, or why that could not be found out.
 
 use crate::running::PROGRAM;

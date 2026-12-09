@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a change is called in the Activity tab, and how it went: the words, apart from the doing.
 
 mod background;

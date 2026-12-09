@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the in-memory stand-in remembers: each area, its snapshots and files.
 
 use crate::vocabulary::domain::{AreaName, SnapshotInfo};

@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Check an assembled repository site before it is published: every signature on it verifies against
 # the committed public key (and that key is the expected one), and what should be there is there.

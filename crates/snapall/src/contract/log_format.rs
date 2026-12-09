@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How the log is written: not at all, as text, or as JSON.
 
 use argenv_resolve::FromRaw;

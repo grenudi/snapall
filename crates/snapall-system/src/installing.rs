@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Running one of the steps that install what is missing, as the command it is.
 
 use snapall_core::protecting::doctor::Step;

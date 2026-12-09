@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # The signing path as the workflow runs it, with a throwaway key: with-key.sh imports the secret and
 # checks its fingerprint, the build scripts sign, check-site.sh verifies, and check-site.sh refuses a

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the window is told about the machine, once, at the start: its tips, what could be protected, whether it may change things.
 
 use super::*;

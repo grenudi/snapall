@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Build a signed APT repository from .deb files: a flat repository (`deb URL ./`), the form for a
 # single project's packages. The packages are copied unchanged, so they stay byte-identical to the

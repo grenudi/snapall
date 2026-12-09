@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How a disk counts the room snapshots take, and switching it on and off.
 
 use std::process::Command;

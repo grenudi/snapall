@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The editor of how many snapshots an area keeps: three settings, each adjusted with the arrows, and the
 //! consequence of them shown as they are set. A change that would remove snapshots asks twice, because a
 //! removed snapshot cannot be brought back.

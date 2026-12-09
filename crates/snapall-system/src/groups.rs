@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The groups file: plain text under `/etc/snapall`, read and written whole. A missing file is simply no
 //! groups; a file that cannot be read is an error that names it and the line, so a typo is never a group
 //! that quietly went missing. It is written to a new file and moved into place, so a crash cannot leave

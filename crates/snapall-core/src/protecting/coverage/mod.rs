@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The parts of a disk that snapshots can protect, and which of them are.
 //!
 //! A snapshot covers one *subvolume* (snapper calls the thing that sets one up a "area"), and it

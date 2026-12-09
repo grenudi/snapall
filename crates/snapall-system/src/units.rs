@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a job's unit file says about it. systemd merges the file with its drop-ins, later ones winning,
 //! and an empty assignment (`OnCalendar=`) clears what came before; reading it the same way is what makes
 //! the schedule shown the schedule that runs.

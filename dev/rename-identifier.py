@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """Rename an identifier across the crates without touching anything that is not the identifier.
 
     dev/rename-identifier.py OLD NEW [--crates a,b] [--skip path,path] [--dry]

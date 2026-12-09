@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the question before a change, in the colour of its weight: yellow for what can be put back, red for what
 //! cannot.
 

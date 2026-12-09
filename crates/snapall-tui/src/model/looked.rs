@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What looking brought back arriving in the window: the areas, snapshots, history, health, groups and points.
 
 use super::*;

@@ -43,7 +43,7 @@
           meta = {
             description = "Snapshot every snapper config in one command, from the CLI or a terminal UI";
             homepage = "https://github.com/grenudi/snapall";
-            license = pkgs.lib.licenses.gpl3Plus;
+            license = pkgs.lib.licenses.bsd0;
             mainProgram = "snapall";
             platforms = pkgs.lib.platforms.linux;
           };

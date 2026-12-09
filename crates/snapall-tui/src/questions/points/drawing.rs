@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the restore points screen: the points, and what putting the chosen one back would change.
 
 use crate::theme::{ACCENT, DIM};

@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # The repository's front page and the files beside the package directories. The instructions on the
 # page are the README's own repo snippets, cut out by their markers, so the two cannot differ.

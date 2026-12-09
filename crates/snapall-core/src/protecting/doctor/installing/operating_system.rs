@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Understanding the operating system: what it is called, which family it belongs to, and whether it can be changed.
 
 /// The fields of `/etc/os-release` that decide how to install a package.

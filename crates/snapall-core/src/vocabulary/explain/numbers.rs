@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Saying how many: a number with its noun, in the right plural.
 
 /// "1 snapshot", "3 snapshots" or "no snapshots": the noun is given in the singular, and takes an `s` unless there is exactly

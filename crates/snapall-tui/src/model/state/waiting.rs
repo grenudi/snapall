@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the window is waiting for: work in flight, the changes it handed to the background, and for how long.
 
 use super::{Notice, Watched};

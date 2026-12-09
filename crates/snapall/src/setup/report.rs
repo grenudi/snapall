@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What setup did, as a report: each area and what happened to it.
 
 use snapall_core::protecting::coverage::Worth;

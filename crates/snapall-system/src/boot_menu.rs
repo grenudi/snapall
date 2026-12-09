@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Looking at the machine for what a boot menu needs, its files and services, and handing the facts on to be
 //! judged (`snapall_core::going_back::boot::assess`). It reads files under a root that tests replace with a
 //! temporary directory, and asks the service manager whether a unit is active.

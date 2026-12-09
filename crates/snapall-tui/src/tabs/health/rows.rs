@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the Health tab lists: each row's name, how it stands, what it means and what Enter does.
 //! A pure function of the report, so it is tested without a terminal.
 

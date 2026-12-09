@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """Pick modules at random to read as a stranger, because that finds what no guard measures.
 
     dev/sample-modules.py [SEED] [PER_LAYER]       defaults: today's date as the seed, 2 per layer

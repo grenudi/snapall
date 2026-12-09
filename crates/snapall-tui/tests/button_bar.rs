@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! The buttons look like buttons (a coloured block, brighter under the mouse, a flash when clicked), the tabs
 //! with them, and the groups can be seen on the main screen.

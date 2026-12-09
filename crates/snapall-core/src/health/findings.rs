@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Finding what is wrong, one check at a time, and the verdict they add up to.
 
 use super::*;

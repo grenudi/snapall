@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # 15. A restore point is the set of snapshots one action took, and one action puts it back
 
 Status: accepted

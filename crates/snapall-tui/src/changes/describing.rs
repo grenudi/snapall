@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a change is called: in the past tense for the Activity tab's record, in the present tense while it runs.
 
 use crate::model::Effect;

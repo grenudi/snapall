@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Taking snapshots: planning which areas, doing it area by area, and reporting how each went.
 
 use crate::looking::snapshots::SnapshotError;

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How many snapshots an area keeps, and the options that say so.
 
 /// How an area's snapshots are kept and cleaned up, as snapper has it set. Fields snapper does not

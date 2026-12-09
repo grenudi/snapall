@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! Changing how many snapshots an area keeps, from the Health tab: what it shows, what it would remove, the
 //! second Enter that a destructive change needs, and what snapper ends up holding.

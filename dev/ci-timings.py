@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """What CI costs, from the runs GitHub kept: wall time, job minutes, and where the time goes.
 
     GITHUB_TOKEN=... dev/ci-timings.py [--runs N] [--workflow NAME] [--steps]

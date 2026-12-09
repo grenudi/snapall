@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What snapall does, with no terminal, no file and no tool in sight: protecting parts of the disk, taking
 //! snapshots, looking at them, going back to them and keeping them.
 //!

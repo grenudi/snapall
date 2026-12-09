@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Restore points: the snapshots that one action took together, one in every area, found again and
 //! put back with a single action.
 //!

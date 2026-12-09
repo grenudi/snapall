@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Whether what a rollback would go back to is still there. It is checked when the rollback is asked for, not when it
 //! was recorded: snapper's cleanup may have removed the snapshot since, and then the honest answer is that it cannot
 //! be done.
