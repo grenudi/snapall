@@ -1,6 +1,14 @@
 # Changelog
 
 All notable changes to snapall are documented here.
+## [0.34.14]
+
+
+### Miscellaneous
+- LICENSE ([14df4fc])
+
+
+
 ## [0.34.13]
 
 
