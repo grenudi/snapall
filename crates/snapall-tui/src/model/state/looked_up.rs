@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What looking brought back, as the window holds it: areas, a file's versions, a restore point's offer, what a restore did.
 
 use crate::model::*;

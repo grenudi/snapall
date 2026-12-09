@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Stop protecting an area: what it would do, in plain words, and the area's name typed out
 //! before it does it. Enter alone, or a `y`, does not answer it.
 

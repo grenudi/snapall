@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a finished change leaves behind in the window: its result, what to show of it, and what to look at again.
 
 use super::*;

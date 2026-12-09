@@ -15,7 +15,7 @@ edition = "2021"
 rust-version = "1.85"
 repository = "https://github.com/grenudi/snapall"
 authors = ["grenudi"]
-license = "GPL-3.0-or-later"
+license = "0BSD"
 
 [workspace.dependencies]
 snapall-core = { path = "crates/snapall-core", version = "0.34.13" }

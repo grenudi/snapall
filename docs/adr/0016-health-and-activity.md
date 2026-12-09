@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # 16. Health and Activity: one place to see whether protection is working
 
 Status: accepted and built

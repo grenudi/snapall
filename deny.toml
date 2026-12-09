@@ -1,9 +1,4 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
-# What `cargo deny check licenses bans sources` enforces in CI. snapall is
-# GPL-3.0-or-later, so every dependency must be GPL-3.0-compatible.
+# What `cargo deny check licenses bans sources` enforces in CI: the licences a dependency may carry.
 
 [licenses]
 allow = [

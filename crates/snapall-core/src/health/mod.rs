@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Health: is protection working, how much room does it take, will old snapshots be cleaned up.
 //!
 //! Facts go in, a report comes out, and nothing here reads the machine. The story is `assess`, below:

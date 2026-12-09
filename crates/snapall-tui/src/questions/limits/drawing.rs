@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the editor of how many snapshots an area keeps, with what the settings would do shown beneath them.
 
 use crate::model::State;

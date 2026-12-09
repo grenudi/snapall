@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The journal's changes as the Activity tab holds them: each one, and which is chosen.
 
 use snapall_core::{JournalEntry, JournalStatus, Source};

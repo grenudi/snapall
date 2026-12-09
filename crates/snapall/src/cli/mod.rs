@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Turning what was typed, and the environment, into a request that is known to be valid ([`Parsed`]).
 //!
 //! Everything here is a pure function of its inputs (no process state), so every rule is a

@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Download the .deb and .rpm files of the newest releases into a directory: the real packages the
 # repository tests and the repositories workflow work from.

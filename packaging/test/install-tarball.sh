@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # The tarball's own installer (packaging/install.sh), on a synthetic unpacked tarball:
 #   - it installs every file where the .deb puts it (so the two lists cannot drift apart),

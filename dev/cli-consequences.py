@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 """What the command line asks before it changes anything, and the way back it records, on real snapper.
 
 Run on the Btrfs fixture (dev/btrfs-fixture.sh up), as root:  python3 dev/cli-consequences.py target/debug/snapall

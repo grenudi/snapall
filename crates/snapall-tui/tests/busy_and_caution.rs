@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! The window says what it is doing and for how long while work is in flight, and says what a restore
 //! also puts back, where the decision is made.

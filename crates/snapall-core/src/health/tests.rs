@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How protection stands: collecting the facts and judging them, against in-memory stand-ins.
 
 #![cfg(test)]

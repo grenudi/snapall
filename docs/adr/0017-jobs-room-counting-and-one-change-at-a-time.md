@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # 17. Background jobs from one catalogue, room counting, and one change at a time
 
 Status: accepted. Every part is built; the rest is designed here and staged.

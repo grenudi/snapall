@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Collecting what is true of the machine: each area's snapshots and limits, the jobs, the room taken.
 
 use crate::keeping::jobs::{self, Job};

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Every flag, positional and environment variable of the command line, declared once, and the commands each applies to.
 //!
 //! Read it as a table. Each entry is one thing a person can give; it says which commands it applies to, and how it is spelled as a flag,

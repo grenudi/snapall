@@ -1,7 +1,3 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """A "Restore from snapshots" entry in the Nautilus (GNOME Files) right-click menu.
 
 Needs the Nautilus Python bindings: python3-nautilus (Debian, Ubuntu), nautilus-python (Fedora),

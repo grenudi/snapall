@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Running a change in the background: it outlives the program that asked for it, and can be asked to stop.
 //!
 //! What runs is the ordinary `snapall` command line, given `--job ID`: the same code path a person types,

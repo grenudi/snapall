@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the restore prompt: what would change, and the offer to put the whole restore point back.
 
 use crate::model::{Button, RestoreStage, State};

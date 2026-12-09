@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How a prompt answers a key: what it returns, and which prompt a key goes to.
 
 use crate::model::*;

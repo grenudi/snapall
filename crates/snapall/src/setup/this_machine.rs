@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Setup on this machine: its facts read from it, and a terminal or a silence to talk through.
 
 use super::*;

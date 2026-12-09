@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # The APT repository format, against real apt: build a repository from released .deb files with a
 # throwaway key, serve it, point apt at it, and check that

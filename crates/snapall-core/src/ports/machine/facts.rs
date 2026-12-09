@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the machine can report: how full a disk is, how a service stands, and what a unit says about itself.
 
 /// How full the disk holding something is.

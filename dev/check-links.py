@@ -1,7 +1,3 @@
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """Fail if a relative link in any Markdown file points at a file that does not exist.
 
 Documentation rots when files move; this is the cheap check that catches it.

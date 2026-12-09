@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How many snapshots an area keeps, and when the oldest go: the settings of automatic cleanup, and what
 //! changing them would do.
 //!

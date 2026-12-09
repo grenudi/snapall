@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the question before the disk starts, or stops, counting the room snapshots take: what it gives, what it
 //! costs, what will happen, and that it can be undone.
 

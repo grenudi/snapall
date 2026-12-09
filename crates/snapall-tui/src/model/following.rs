@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Following the changes that run on their own: looking at the journal once a second while anything runs,
 //! and noticing when one that this window started has ended.
 

@@ -1,9 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
 <!-- snapall: a stack of layers (the snapshots you keep) and a restore arrow (going back to one). -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
   <title>snapall</title>

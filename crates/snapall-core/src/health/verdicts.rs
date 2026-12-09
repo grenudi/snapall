@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What judging produces: levels, topics, remedies, findings, chips and the verdict.
 
 /// How much a finding matters, least first.

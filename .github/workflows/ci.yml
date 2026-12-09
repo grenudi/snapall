@@ -454,14 +454,13 @@ jobs:
         run: env -i result/bin/snapall doctor | tee /dev/stderr | grep -q '^ok    snapper' || true
 
   licenses:
-    name: licenses and advisories (reuse, cargo-deny)
+    name: licenses and advisories (cargo-deny)
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    # snapall is GPL-3.0-or-later: every file says so, and no dependency may be incompatible. The same prebuilt tool reads
+    # The licences of the dependencies, checked against deny.toml. The same prebuilt tool reads
     # the RustSec database: the advisories were a job of their own that compiled cargo-audit from source on every run.
     steps:
       - uses: actions/checkout@v7
-      - uses: fsfe/reuse-action@v6
       - uses: EmbarkStudios/cargo-deny-action@v2
         with:
           command: check advisories licenses bans sources

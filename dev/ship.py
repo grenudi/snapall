@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """Ship the current branch: push, open the pull request, wait for CI, merge, wait for main, release, verify the release.
 
     GITHUB_TOKEN=... dev/ship.py "refactor: what changed" [--body-file FILE] [--no-release | --release]

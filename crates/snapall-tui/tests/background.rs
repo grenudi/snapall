@@ -1,8 +1,4 @@
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Work in flight: what the model counts, what it refuses, and what stays available while
 //! snapper is busy. The pure model is driven directly (no executor), so "in flight" can be held
 //! open as long as a test needs.

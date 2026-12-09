@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The background jobs snapall depends on or watches: one catalogue, so that a name is written once.
 //! Everything that mentions a job (how it is asked after, the commands that check on it and control
 //! it, the words for its schedule) is derived from the entry here and from what the machine says about

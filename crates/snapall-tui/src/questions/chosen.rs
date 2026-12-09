@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What a question about snapshots acts on first: the chosen area, in the snapshots list the person is working in.
 
 use crate::model::{Notice, Pane, State};

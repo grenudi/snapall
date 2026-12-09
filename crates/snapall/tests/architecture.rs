@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Fitness functions: the dependency rule, checked against `cargo metadata` on every test
 //! run. Documentation alone does not keep boundaries; this does.
 
@@ -741,8 +737,7 @@ fn purpose_of(path: &str, code: &str) -> String {
 /// one, so it is always what the code says.
 fn outline() -> String {
     let mut out = String::from(
-        "<!--\nSPDX-FileCopyrightText: 2026 grenudi\n\nSPDX-License-Identifier: GPL-3.0-or-later\n-->\n\n\
-         # Outline\n\nWhat each part of snapall says it is for, read from the first line of each module. \
+        "# Outline\n\nWhat each part of snapall says it is for, read from the first line of each module. \
          Generated: do not edit. After changing what a module is for, run\n\
          `UPDATE_OUTLINE=1 cargo test -p snapall --test architecture the_outline`.\n",
     );

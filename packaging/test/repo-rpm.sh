@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # The RPM repository format, as far as it can be checked without dnf: a directory per architecture,
 # metadata signed by the key, and signed metadata that carries each package's real checksum (which

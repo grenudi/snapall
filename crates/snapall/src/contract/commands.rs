@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The commands: what can be asked for, each with the acts it does and the flags their weight gives it.
 
 use snapall_core::{Act, Weight};

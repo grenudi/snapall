@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Reading the mount table: each place a disk is attached.
 
 /// A filesystem mounted at a directory.

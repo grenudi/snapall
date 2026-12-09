@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Can a snapshot be booted? The question behind "restore the system".
 //!
 //! snapall does **not** write bootloader entries and does **not** restore the system root

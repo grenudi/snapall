@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Finding restore points among snapshots: by their tag, or by matching what one action took together.
 
 use crate::ports::snapshots::SnapshotBackend;

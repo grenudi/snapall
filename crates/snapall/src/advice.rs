@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What to tell someone whose file no snapshot can contain: why, and what to do about it, in
 //! snapall's own words and with snapall's own command.
 

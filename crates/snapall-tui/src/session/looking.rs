@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the window asks to be looked at, answered from the backend and the machine.
 
 use super::executor::{describe, Executor};

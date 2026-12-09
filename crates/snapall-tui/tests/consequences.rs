@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! What the window asks before it changes anything: one question, at the weight the core's table gives the
 //! change, never answered by a bare Enter, and each change leaves its way back in the record.

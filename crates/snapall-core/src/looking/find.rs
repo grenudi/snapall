@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Finding what a person points at: one snapshot of an area, by its number.
 
 use crate::looking::snapshots::{snapshots_of, SnapshotError};

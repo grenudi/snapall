@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The frame every prompt shares: its size and place (clear of the three lines beneath), its buttons, and the drawing of any of them.
 
 use crate::model::{Button, Click, Modal, State};

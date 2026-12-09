@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Running a program and reading what it says: what it printed, what the service manager says of a unit, and
 //! the numbers `df` prints.
 

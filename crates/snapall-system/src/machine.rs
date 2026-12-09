@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The machine snapall is running on, answering the core's questions: its disk, its jobs, its clock, how room is
 //! counted, and who else is making a change.
 

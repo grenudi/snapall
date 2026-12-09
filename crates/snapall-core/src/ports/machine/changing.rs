@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Making a change one at a time: what is held while it is made, and what it is told when another is already being made.
 
 /// Another snapall is making a change, so this one must wait.

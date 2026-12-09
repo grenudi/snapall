@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What was asked for: the request, how it logs, and the error in asking.
 
 use crate::contract::LogFormat;

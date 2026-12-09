@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How a change went, and the way back from it, read from what came back.
 
 use crate::model::{Effect, Msg, PointOutcome};

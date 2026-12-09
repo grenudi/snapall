@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! `snapall setup`: find the parts of the disk that snapshots do not cover, explain what that means
 //! in plain words, ask, and set them up. A person should never need a command outside snapall to
 //! get protected, nor know a word snapall has not explained.

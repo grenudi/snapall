@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Everything the command line does, by what it is for. One module for each purpose, and `change` for what they
 //! all share: a change being made. This file is only the map; each command is a short function in the module
 //! that its purpose names.

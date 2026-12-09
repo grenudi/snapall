@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Putting an area, or one path of it, back to how a snapshot had it, with a safety snapshot first.
 
 use crate::looking::snapshots::{ensure_area, SnapshotError};

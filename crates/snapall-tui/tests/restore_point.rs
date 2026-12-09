@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! Putting every area back from the restore prompt: the offer, what `A` does and does not touch, the
 //! way back, and that a snapshot taken alone is not offered anything. Drawn at 80x24.

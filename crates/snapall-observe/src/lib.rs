@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Reporting what snapall did: every call to the backend timed and written as a line of text or JSON.
 //!
 //! [`Observed`] wraps any [`SnapshotBackend`], times every call and reports it to an

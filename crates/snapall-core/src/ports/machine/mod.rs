@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the machine can tell snapall besides what snapper says: how full a disk is, whether a
 //! background job is switched on and running, what time it is there. A port, like the snapshot
 //! backend: the core states what it needs, an adapter answers it, and nothing else knows how.

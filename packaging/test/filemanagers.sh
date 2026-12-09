@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # The file-manager integration, tested without a desktop:
 #   1. each entry has what its file manager's documentation requires, and runs the launcher on one file;

@@ -1,11 +1,8 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Everything that has to pass before a change is shipped, in one command with a compact result.
 #
-#   dev/gate.sh          the fast gate, a minute or two: format, clippy, documentation, links, licences, and the tests that need
+#   dev/gate.sh          the fast gate, a minute or two: format, clippy, documentation, links, and the tests that need
 #                        no disk (which include the architecture checks and the findability test). Run this before every push.
 #   dev/gate.sh --full   adds what needs the Btrfs fixture and root: golden output, the whole test suite on real snapper, the
 #                        terminal journeys, the consequences, the completions and the audit trail. CI runs all of that on every
@@ -44,7 +41,6 @@ step clippy        cargo clippy --workspace --all-targets --all-features -- -D w
 step docs          env RUSTDOCFLAGS="-D warnings" cargo doc --workspace --no-deps --all-features --locked
 step links         python3 dev/check-links.py
 step ship-policy   python3 dev/test_ship.py
-step licences      reuse lint
 step snippets      ./dev/check-snippets.sh
 step tests         cargo test --workspace --all-features --locked
 

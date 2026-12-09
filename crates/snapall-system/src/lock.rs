@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Taking turns at changing things: the right to make a change is held in a file, so that two restores, or a
 //! restore and a deletion, do not race each other.
 //!

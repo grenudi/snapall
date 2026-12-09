@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The window's executor: it performs each effect against the backend and the machine, and answers with the message that describes the outcome.
 
 use crate::changes::{

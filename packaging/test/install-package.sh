@@ -1,9 +1,5 @@
 #!/bin/sh
 
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 # Run INSIDE a fresh distro container (as root), repo mounted at /w, packages in /w/dist.
 # Installs the real package the way a user would and checks that the dependency on snapper
 # was honoured (it pulled snapper in) and that the program runs.

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Where a click lands, worked out from the same layout the drawing used.
 
 use crate::view::*;

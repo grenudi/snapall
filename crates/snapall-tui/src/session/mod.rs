@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The window run synchronously: the model plus an executor, as the tests drive it.
 //!
 //! [`Executor`] performs one effect against a backend and answers with the message that describes the outcome.

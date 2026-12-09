@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The setup conversation: find what is not protected, explain what that means, ask, and set it up.
 
 use super::*;

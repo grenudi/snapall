@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What was written when a change began, went on and ended: the events, and how a change can be undone.
 
 /// Who made the change.

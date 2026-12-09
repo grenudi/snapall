@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Names and numbers that are parsed once, at the boundary: an area, a description, a snapshot number, a restore point.
 
 use std::fmt;

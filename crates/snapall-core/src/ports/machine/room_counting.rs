@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How the disk counts the room snapshots take, which way it can be switched, and whether that can be done.
 
 /// How a disk counts the room snapshots take.

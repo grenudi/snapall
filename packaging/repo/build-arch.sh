@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Build a signed pacman repository from a built package: the package gets a detached signature, and
 # the repository database is signed too, so a client can require both (`SigLevel = Required`). Run

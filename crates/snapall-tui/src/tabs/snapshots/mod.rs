@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The Snapshots tab: the protected areas on the left and the chosen area's snapshots on the right.
 
 mod arriving;

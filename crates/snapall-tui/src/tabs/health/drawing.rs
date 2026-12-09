@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the Health tab: the rows, the verdict above them and the detail of the chosen one.
 
 use super::*;

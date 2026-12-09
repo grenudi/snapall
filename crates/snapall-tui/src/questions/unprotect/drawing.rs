@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the question before an area stops being protected: the plan in plain words, in red where it is
 //! destructive, and the name to type.
 

@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # The scripts that test upgrades and build the package repositories must choose "the newest releases"
 # by VERSION. GitHub's releases API does not: it lists tags sorted as text, so 0.10.0 comes after

@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # ADR 18: What snapall asks before it acts, and the way back from what it did
 
 Status: accepted. Built in the command line, the record and the window; not built: an undo key in the window.

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Talking to snapper, tested through what it offers, with a scripted stand-in for the real tool.
 
 #![cfg(test)]

@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # ADR 19: The code states what the app is for, in layers, and nothing restates it
 
 Status: accepted. The rule and the first layer are built; the layer that owns a change is designed, not built.

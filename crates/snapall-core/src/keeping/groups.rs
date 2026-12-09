@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Groups: a name for a set of protected areas, so that "take a snapshot of my theming" is one thing to
 //! say. `all` is always there and means every protected area; it is not stored and cannot be changed.
 //! The others are the person's own.

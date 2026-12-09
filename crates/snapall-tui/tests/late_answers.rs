@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! An answer belongs to the question that asked it. The window looks things up in the background, so an answer can
 //! arrive after its question was closed, or after the person has moved on to another: it must go nowhere, and must

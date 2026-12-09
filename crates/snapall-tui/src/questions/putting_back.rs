@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The words the two ways of putting something back share: how many areas, and that each is saved first.
 
 /// "1 area" or "3 areas".

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! A stand-in for the machine: how a test arranges what it says, and how it looks at what it was told.
 
 use crate::keeping::groups::Groups;

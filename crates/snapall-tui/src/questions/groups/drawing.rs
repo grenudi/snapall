@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Drawing the groups prompt: the list, naming a new group, and choosing its areas, each with the keys that work
 //! on it said on the screen.
 

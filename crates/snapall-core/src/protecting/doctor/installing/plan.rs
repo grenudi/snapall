@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! How to install the snapshot tool: the steps for each kind of system, and how they are described.
 
 use super::*;

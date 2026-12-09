@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Moving through the lists: the cursor, jumping, scrolling, and marking snapshots.
 
 use crate::model::*;

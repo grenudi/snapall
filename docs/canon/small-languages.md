@@ -1,9 +1,3 @@
-<!--
-SPDX-FileCopyrightText: 2026 grenudi
-
-SPDX-License-Identifier: GPL-3.0-or-later
--->
-
 # Every layer is the top of the layers beneath it
 
 A way of writing software so that the code itself is the specification and cannot drift from it. It is meant to be

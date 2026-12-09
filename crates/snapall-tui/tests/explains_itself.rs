@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 //! The UI explains itself: every button says what it does, the help teaches what snapshots are for
 //! someone who knows nothing, and no screen a newcomer can reach uses a word snapall has not

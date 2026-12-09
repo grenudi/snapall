@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What snapall reports about what it did: the events, and whoever receives them.
 //!
 //! The canon makes observability a first-class outbound port, not an afterthought. This module

@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! Parsing what was typed: the command, its words, and what to suggest when it is mistyped.
 
 use super::*;

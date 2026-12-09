@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Build a signed RPM repository from .rpm files, one directory per architecture (`$basearch`), for
 # dnf and zypper. The packages are copied unchanged, so they stay byte-identical to the release

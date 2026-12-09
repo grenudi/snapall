@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The app's journeys through the core: taking, looking, restoring and protecting, against in-memory stand-ins.
 
 #![cfg(test)]

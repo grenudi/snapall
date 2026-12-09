@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! The program: read what was asked, set up what it works with, carry it out, and end with the right exit code.
 //!
 //! Exit status: 0 done; 1 a snapshot or snapper call failed; 2 the invocation is wrong.

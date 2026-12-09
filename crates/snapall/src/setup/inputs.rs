@@ -1,7 +1,3 @@
-// SPDX-FileCopyrightText: 2026 grenudi
-//
-// SPDX-License-Identifier: GPL-3.0-or-later
-
 //! What the setup flow is given: the facts about the machine, what was asked for, and how it talks and acts.
 
 use snapall_core::vocabulary::explain::Cleanup;

@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-
 """The release policy of dev/ship.py, which decides when a merge releases. A wrong answer either floods users with versions or
 never releases, and nothing else would notice."""
 import importlib.util, os

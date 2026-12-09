@@ -1,7 +1,4 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2026 grenudi
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
 #
 # What snapall prints, for a fixed set of commands on a fresh Btrfs fixture: text, JSON, error messages and exit codes, with what
 # changes from run to run (dates, numbers, the version) made stable. A refactoring that must not change behaviour is shown not to
