@@ -12,6 +12,7 @@ Every known gap lives here, not in a prose TODO.
 | 5 | TUI: browse the changed files of a snapshot (restore of a whole config and `snapall changes` exist; picking single paths in the TUI does not) | open |
 | 6 | `doctor`: show the boot partition's size against limine-snapper-sync's 4 GiB recommendation (read-only; the commonest practical blocker) | open |
 | 7 | Confirm snapper's allowed config-name characters; `AreaName` is currently stricter than necessary | open |
+| 8 | CI's "Repository formats" fails in `packaging/test/repo-rpm.sh`: it reads the rpm repository's metadata as gzip (Python's `gzip`), and the runner's createrepo now writes zstd (`gzip.BadGzipFile: Not a gzipped file (b'(\xb5')`, run 48160941923, 2026-12-08). The job runs only when the build inputs change (it was skipped on a docs change), so every dependency bump is held until the test reads the compression the metadata names (repomd.xml) - in shell or Rust, without Python (practice 21). It holds this branch's serde_json 1.0.157 bump (RUSTSEC-2026-0649, -0650, -0659), which cargo-deny asks of every change | open |
 
 What is deliberately *not* here (package-manager hooks, more log sinks, Btrfs checks, branch protection) is in [ADR 11](adr/0011-scope-what-snapall-is-not.md).
 
