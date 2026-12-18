@@ -10,9 +10,9 @@ checksum = "683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923"
 
 [[package]]
 name = "argenv"
-version = "0.3.0"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f575bb82295f755228bebe4036b2d9dd550afc76832fc43f49d8f86a87c4df0b"
+checksum = "4b48bf55dfd7e6f16011d662f46d399bacdb97e652e954fae7cc5059716d376b"
 dependencies = [
  "serde",
  "serde_json",
@@ -20,9 +20,9 @@ dependencies = [
 
 [[package]]
 name = "argenv-resolve"
-version = "0.3.2"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d33e20d9b0f5d50c6b5c7b13d5dea120a1f1d5c5d8995c16ed0d9da71fd3dbd4"
+checksum = "e9654c4997009d259c542bf2afb79493da4d205100918a83fac3c2c963aa106c"
 dependencies = [
  "argenv",
  "serde",
